@@ -115,3 +115,7 @@ sistema-notificaciones-universidad-java
 
 Proyecto academico - Diseno de Software  
 Universidad - 2024
+
+## Diagrama de Clases en Papel
+<img width="1280" height="960" alt="Diagrama Poliformismo" src="https://github.com/user-attachments/assets/865918ed-c51d-400e-b108-bca93a217cb0" />
+
